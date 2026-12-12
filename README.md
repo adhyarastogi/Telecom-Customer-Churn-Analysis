@@ -12,8 +12,8 @@ The project demonstrates the application of Tableau dashboard development, custo
 
 ## 📊 Project Presentation
 
-- **View Full Presentation (PDF):** [Add PDF Link]
-- **Download PowerPoint Presentation:** [Add PowerPoint Link]
+- [View Full Presentation (PDF)](./Telecom_Churn_Analysis.pdf)
+- [Download PowerPoint Presentation](./Telecom_Churn_Analysis.pptx)
 
 ## 🛠️ Tools & Technologies
 
